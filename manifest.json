@@ -1,0 +1,9 @@
+{
+    "file": "data/college_info.pdf",
+    "file_hash": "ed5c155cdc23db9aac1e2d702cdb43d517ffdc1b5f251857885be1c25373a6a9",
+    "chunk_size": 1200,
+    "chunk_overlap": 300,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "number_of_pages": 129,
+    "number_of_chunks": 228
+}
